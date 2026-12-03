@@ -16,10 +16,9 @@ export default function TopPage() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[#FAF8F3]/90 backdrop-blur border-b border-[#2B5F7A]/10 px-6 py-4 flex justify-between items-center">
         <a href="/" className="font-serif text-[#2B5F7A] tracking-widest text-sm">BLOOM LINK</a>
         <div className="hidden md:flex gap-6 items-center">
-          <a href="/garden" className="text-xs tracking-widest text-[#7A8E9A] hover:text-[#2B5F7A] transition-colors">自分を整える</a>
-          <a href="/compass" className="text-xs tracking-widest text-[#7A8E9A] hover:text-[#2B5F7A] transition-colors">軸を描く伴走</a>
-          <a href="/business-program" className="text-xs tracking-widest text-[#7A8E9A] hover:text-[#2B5F7A] transition-colors">ビジネス伴走</a>
-          <a href="/travel" className="text-xs tracking-widest text-[#7A8E9A] hover:text-[#2B5F7A] transition-colors">✈️ 旅</a>
+          <a href="/garden" className="text-xs tracking-widest text-[#7A8E9A] hover:text-[#2B5F7A] transition-colors">Blooming Garden</a>
+          <a href="/support" className="text-xs tracking-widest text-[#7A8E9A] hover:text-[#2B5F7A] transition-colors">経営者サポート</a>
+          <a href="/compass" className="text-xs tracking-widest text-[#7A8E9A] hover:text-[#2B5F7A] transition-colors">Blooming Compass</a>
           <a href="/rie" className="text-xs tracking-widest text-[#7A8E9A] hover:text-[#2B5F7A] transition-colors">About Rie</a>
           <a href="/contact" className="text-xs tracking-widest px-5 py-2 rounded-full text-white transition-all hover:-translate-y-0.5" style={{background: "#C4714A"}}>お問い合わせ</a>
         </div>
@@ -110,7 +109,7 @@ export default function TopPage() {
                 name: "経営者サポート",
                 tag: "時間と心の余白を、つくる",
                 desc: "オンライン秘書チームが裏側を担い、経営者が自分の仕事に集中できる環境を整える、伴走サポート。",
-                href: "/contact",
+                href: "/support",
                 price: "お問い合わせ",
                 icon: "🤝",
                 color: "#C9A96E",
@@ -136,15 +135,15 @@ export default function TopPage() {
                   <span style={{fontSize: "1.5rem", lineHeight: 1}}>{item.icon}</span>
                   <span style={{fontSize: "0.65rem", letterSpacing: "0.15em", color: item.color, border: `1px solid ${item.color}`, padding: "0.2rem 0.6rem", borderRadius: 100, opacity: 0.8}}>{item.tag}</span>
                 </div>
-                <p className="font-serif text-[#2B5F7A] mb-3" style={{fontSize: "1.1rem", fontWeight: 300}}>{item.name}</p>
-                <p style={{fontSize: "0.78rem", lineHeight: 1.9, color: "#7A8E9A", marginBottom: "1rem"}}>{item.desc}</p>
+                <p className="font-serif text-[#2B5F7A] mb-3" style={{fontSize: "1.35rem", fontWeight: 300}}>{item.name}</p>
+                <p style={{fontSize: "0.92rem", lineHeight: 2, color: "#7A8E9A", marginBottom: "1rem"}}>{item.desc}</p>
                 {item.voice && (
-                  <p style={{fontSize: "0.75rem", lineHeight: 1.9, color: "#2A3540", borderTop: "1px solid #F0EBE0", paddingTop: "0.9rem", marginBottom: "1rem"}}>
+                  <p style={{fontSize: "0.88rem", lineHeight: 1.9, color: "#2A3540", borderTop: "1px solid #F0EBE0", paddingTop: "0.9rem", marginBottom: "1rem"}}>
                     「{item.voice}」
-                    <span style={{display: "block", fontSize: "0.65rem", color: "#7A8E9A", marginTop: "0.3rem"}}>{item.voiceLabel}</span>
+                    <span style={{display: "block", fontSize: "0.72rem", color: "#7A8E9A", marginTop: "0.3rem"}}>{item.voiceLabel}</span>
                   </p>
                 )}
-                <p style={{fontSize: "0.72rem", color: item.color, letterSpacing: "0.1em"}}>{item.price} →</p>
+                <p style={{fontSize: "0.82rem", color: item.color, letterSpacing: "0.1em"}}>{item.price} →</p>
               </a>
             ))}
           </div>
@@ -218,7 +217,7 @@ export default function TopPage() {
       <footer className="py-8 text-center" style={{background: "#2A3540"}}>
         <p className="font-serif tracking-widest mb-2" style={{color: "rgba(255,255,255,0.4)", fontSize: "0.85rem"}}>BLOOM LINK</p>
         <div className="flex justify-center gap-6 mb-3 flex-wrap">
-          {[["Blooming Garden","/garden"],["Compass Program","/compass"],["Business Program","/business-program"],["プライバシーポリシー","/privacy"],["特定商取引法","/tokutei"],["お問い合わせ","/contact"]].map(([label,href]) => (
+          {[["Blooming Garden","/garden"],["経営者サポート","/support"],["Blooming Compass","/compass"],["プライバシーポリシー","/privacy"],["特定商取引法","/tokutei"],["お問い合わせ","/contact"]].map(([label,href]) => (
             <a key={label} href={href} style={{fontSize: "0.68rem", color: "rgba(255,255,255,0.3)", textDecoration: "none"}}>{label}</a>
           ))}
         </div>

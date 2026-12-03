@@ -11,6 +11,7 @@ import Tokutei from './pages/Tokutei'
 import Contact from './pages/Contact'
 import Travel from './pages/Travel'
 import Rie from './pages/Rie'
+import Support from './pages/Support'
 
 // 別ページから /garden#launch のようなハッシュ付きURLで来たとき、
 // React Routerは自動でスクロールしないので該当セクションまで移動させる
@@ -34,6 +35,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
       <Routes>
         <Route path="/" element={<TopPage />} />
         <Route path="/garden" element={<Garden />} />
+        <Route path="/support" element={<Support />} />
         <Route path="/compass" element={<CompassProgram />} />
         <Route path="/business-program" element={<BLBusinessProgram />} />
         <Route path="/privacy" element={<Privacy />} />
