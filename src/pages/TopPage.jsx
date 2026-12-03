@@ -56,8 +56,35 @@ export default function TopPage() {
         </div>
       </section>
 
+      {/* ABOUT RIE */}
+      <section className="py-24 px-6 bg-white">
+        <div className="max-w-3xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="rounded overflow-hidden" style={{aspectRatio: "3/4", maxHeight: 460}}>
+              <img src={PROFILE_IMG} alt="Rie"
+                style={{width: "100%", height: "100%", objectFit: "cover", objectPosition: "top"}} />
+            </div>
+            <div>
+              <span className="text-xs tracking-[0.3em] text-[#C4714A] uppercase">About Rie</span>
+              <h2 className="font-serif text-[#2B5F7A] mt-4 mb-2" style={{fontSize: "2rem", fontWeight: 300}}>Rie</h2>
+              <p style={{fontSize: "0.7rem", letterSpacing: "0.15em", color: "#7A8E9A", marginBottom: "1.5rem"}}>
+                BLOOM LINK Founder
+              </p>
+              <div style={{width: 30, height: 1, background: "#C4714A", marginBottom: "1.5rem"}} />
+              <p style={{fontSize: "0.85rem", lineHeight: 2.6, color: "#7A8E9A", marginBottom: "1.5rem"}}>
+                元・大手企業秘書。フレンチオーナーシェフの妻。二児の母。35カ国渡航。<br /><br />
+                これまでの出会いが、人生の見方を変えてくれた。今、目の前にいる人と、同じ景色を見て共に感動したい——それが、私が大事にしていることです。
+              </p>
+              <a href="/rie" className="inline-block text-xs tracking-widest" style={{color: "#2B5F7A", borderBottom: "1px solid #2B5F7A"}}>
+                Rieについてもっと見る →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* SERVICES */}
-      <section id="services" className="py-24 px-6 bg-white">
+      <section id="services" className="py-24 px-6" style={{background: "#FAF8F3"}}>
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-14">
             <span className="text-xs tracking-[0.3em] text-[#C4714A] uppercase">Services</span>
@@ -66,61 +93,40 @@ export default function TopPage() {
               あなたの旅に、合った入口から。
             </h2>
           </div>
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-3 gap-6">
             {[
               {
                 name: "Blooming Garden",
-                tag: "コミュニティ",
-                desc: "ここは、自分に戻る場所。心と身体を整え、仲間と一緒に自分の軸を育てていく月額コミュニティ。",
+                tag: "自分に戻る場所",
+                desc: "書くことで、自分に戻る。ジャーナリングのオンラインサロン。",
                 href: "/garden",
                 price: "¥3,500/月〜",
                 icon: "🌱",
                 color: "#2B5F7A",
+                voice: "安心して本音が言える場所",
+                voiceLabel: "メンバーの声",
               },
               {
-                name: "Launch Lab",
-                tag: "ビジネス実践コミュニティ",
-                desc: "挑戦を形にする場所。仲間と動きながら、自分の名前で小さく収益を作っていく。Blooming Gardenとセットでのご参加です。",
-                href: "/garden#launch",
-                price: "¥10,000/月〜",
-                icon: "🚀",
-                color: "#C4714A",
+                name: "経営者サポート",
+                tag: "時間と心の余白を、つくる",
+                desc: "オンライン秘書チームが裏側を担い、経営者が自分の仕事に集中できる環境を整える、伴走サポート。",
+                href: "/contact",
+                price: "お問い合わせ",
+                icon: "🤝",
+                color: "#C9A96E",
+                voice: "細かな部分をサポートしてもらえるので、スライド作成とFB/ブログ/インスタ更新に集中できました",
+                voiceLabel: "ご利用者の声",
               },
               {
-                name: "Blooming Compass Program",
-                tag: "マンツーマン伴走",
-                desc: "自分の軸を育てる6ヶ月。現状把握から未来設定まで、Rieと一対一で深めていくプログラム。",
+                name: "Blooming Compass",
+                tag: "この先の景色を、描く",
+                desc: "6ヶ月かけて自分を知り、これからの道筋を描くプログラム。",
                 href: "/compass",
                 price: "¥330,000",
                 icon: "🧭",
                 color: "#2B5F7A",
-              },
-              {
-                name: "BLOOM LINK Business Program",
-                tag: "実践プログラム",
-                desc: "オンラインで収益を作る6ヶ月。自分のビジネスを作る道も、経営者の右腕になる道も。",
-                href: "/business-program",
-                price: "¥330,000",
-                icon: "📈",
-                color: "#C4714A",
-              },
-              {
-                name: "経営者パートナーマッチング",
-                tag: "バックオフィスパートナー",
-                desc: "誰かの夢を支えながら自分も成長する。経営者の信頼できるパートナーとして、業務やチームづくりに一緒に向き合います。",
-                href: "/contact",
-                price: "無料相談",
-                icon: "🤝",
-                color: "#C9A96E",
-              },
-              {
-                name: "旅アドバイザー",
-                tag: "旅プランニング",
-                desc: "旅は観光ではなく、人生の可能性を広げる体験。35カ国以上の経験をもとに、あなたの旅をプランニング。",
-                href: "/travel",
-                price: "無料相談",
-                icon: "✈️",
-                color: "#2B5F7A",
+                voice: "自分のことを知ろうとするきっかけに。今後、どんなことをしていったらいいか、その道筋を教えてもらえた",
+                voiceLabel: "修了生の声",
               },
             ].map((item, i) => (
               <a key={i} href={item.href}
@@ -132,6 +138,12 @@ export default function TopPage() {
                 </div>
                 <p className="font-serif text-[#2B5F7A] mb-3" style={{fontSize: "1.1rem", fontWeight: 300}}>{item.name}</p>
                 <p style={{fontSize: "0.78rem", lineHeight: 1.9, color: "#7A8E9A", marginBottom: "1rem"}}>{item.desc}</p>
+                {item.voice && (
+                  <p style={{fontSize: "0.75rem", lineHeight: 1.9, color: "#2A3540", borderTop: "1px solid #F0EBE0", paddingTop: "0.9rem", marginBottom: "1rem"}}>
+                    「{item.voice}」
+                    <span style={{display: "block", fontSize: "0.65rem", color: "#7A8E9A", marginTop: "0.3rem"}}>{item.voiceLabel}</span>
+                  </p>
+                )}
                 <p style={{fontSize: "0.72rem", color: item.color, letterSpacing: "0.1em"}}>{item.price} →</p>
               </a>
             ))}
@@ -140,7 +152,7 @@ export default function TopPage() {
       </section>
 
       {/* TRAVEL GALLERY */}
-      <section className="py-24 px-6" style={{background: "#FAF8F3"}}>
+      <section className="py-24 px-6 bg-white">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <span className="text-xs tracking-[0.3em] text-[#C4714A] uppercase">Life is Travel</span>
@@ -173,53 +185,6 @@ export default function TopPage() {
           <p className="text-center mt-6" style={{fontSize: "0.78rem", color: "#7A8E9A"}}>
             35カ国以上を旅してきた経験が、BLOOM LINKのすべての土台になっています。
           </p>
-        </div>
-      </section>
-
-      {/* VOICES */}
-      <section className="py-24 px-6" style={{background: "#FAF8F3"}}>
-        <div className="max-w-3xl mx-auto">
-          <span className="text-xs tracking-[0.3em] text-[#C4714A] uppercase">Voices</span>
-          <h2 className="font-serif text-[#2B5F7A] mt-4 mb-4"
-            style={{fontSize: "clamp(1.6rem, 3.5vw, 2.4rem)", fontWeight: 300}}>お客様の声</h2>
-          <p style={{fontSize: "0.82rem", color: "#7A8E9A", lineHeight: 2, marginBottom: "2.5rem"}}>
-            経営者サポートをご利用いただいている方からいただいたご感想を、原文のまま紹介します。
-          </p>
-          <div className="bg-white rounded p-6">
-            <p style={{fontSize: "0.65rem", letterSpacing: "0.15em", color: "#C4714A", marginBottom: "0.9rem"}}>経営者サポート</p>
-            <p style={{fontSize: "0.82rem", lineHeight: 1.9, color: "#2A3540", marginBottom: "0.7rem"}}>一人で抱えていることが多くてキャパオーバーでした。一人だと前に進みにくいことも。（ま、いっかになって先送りしてしまうこともあったので）</p>
-            <p style={{fontSize: "0.82rem", lineHeight: 1.9, color: "#2A3540", marginBottom: "0.7rem"}}>きちんとした分析に基づき、「誰かの」勝ちパターンではなく「私の」勝ちパターンを一緒に見つけていただけることが一番ありがたく感じています。</p>
-            <p style={{fontSize: "0.82rem", lineHeight: 1.9, color: "#2A3540", marginBottom: "0.7rem"}}>「これ、どう思います？」ってAIじゃなくて信頼できる「人」に相談できることも、私は安心感を感じています。</p>
-            <p style={{fontSize: "0.82rem", lineHeight: 1.9, color: "#2A3540", marginBottom: "0.7rem"}}>前に比べると、「やらなきゃ」じゃなくて「やりたい」発信ができる環境が整ってきました。</p>
-            <p style={{fontSize: "0.75rem", lineHeight: 1.9, color: "#7A8E9A", marginTop: "1rem"}}>山下 杏梨沙さん<br />エステサロン経営・個人サロン様専門プロデューサー</p>
-          </div>
-        </div>
-      </section>
-
-      {/* ABOUT RIE */}
-      <section className="py-24 px-6 bg-white">
-        <div className="max-w-3xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div className="rounded overflow-hidden" style={{aspectRatio: "3/4", maxHeight: 460}}>
-              <img src={PROFILE_IMG} alt="Rie"
-                style={{width: "100%", height: "100%", objectFit: "cover", objectPosition: "top"}} />
-            </div>
-            <div>
-              <span className="text-xs tracking-[0.3em] text-[#C4714A] uppercase">About Rie</span>
-              <h2 className="font-serif text-[#2B5F7A] mt-4 mb-2" style={{fontSize: "2rem", fontWeight: 300}}>Rie</h2>
-              <p style={{fontSize: "0.7rem", letterSpacing: "0.15em", color: "#7A8E9A", marginBottom: "1.5rem"}}>
-                BLOOM LINK Founder
-              </p>
-              <div style={{width: 30, height: 1, background: "#C4714A", marginBottom: "1.5rem"}} />
-              <p style={{fontSize: "0.85rem", lineHeight: 2.6, color: "#7A8E9A", marginBottom: "1.5rem"}}>
-                元・大手企業秘書。フレンチオーナーシェフの妻。二児の母。35カ国渡航。<br /><br />
-                これまでの出会いが、人生の見方を変えてくれた。今、目の前にいる人と、同じ景色を見て共に感動したい——それが、私が大事にしていることです。
-              </p>
-              <a href="/rie" className="inline-block text-xs tracking-widest" style={{color: "#2B5F7A", borderBottom: "1px solid #2B5F7A"}}>
-                Rieについてもっと見る →
-              </a>
-            </div>
-          </div>
         </div>
       </section>
 
